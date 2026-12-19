@@ -1,0 +1,11 @@
+# ビルド出力
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.aps
+*.ipch
+*.VC.db
+*.VC.opendb
